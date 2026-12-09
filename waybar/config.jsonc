@@ -1,0 +1,18 @@
+{
+    "layer": "top",
+    "position": "top",
+    "height": 32,
+    "spacing": 20,                // gap between the three island containers
+    "margin": "8px 16px",
+    "exclusive": true,
+    "expand-center": true,        // center section takes available space
+    "expand-left": false,
+    "expand-right": false,
+
+    "include": [
+        "modules/left.jsonc",
+        "modules/center.jsonc",
+        "modules/right.jsonc"
+    ]
+}
+

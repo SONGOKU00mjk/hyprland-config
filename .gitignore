@@ -1,0 +1,11 @@
+# Build output
+*.so
+*.so.build
+*.so.md5
+*.o
+.build/
+
+# Editor / OS noise
+.DS_Store
+*~
+*.swp

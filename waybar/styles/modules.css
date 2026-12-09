@@ -1,0 +1,197 @@
+/* ============================== GLOBAL ============================== */
+* {
+    font-family: "JetBrainsMono Nerd Font", "JetBrainsMono NF", "JetBrains Mono", monospace;
+    font-size: 13px;
+    font-weight: 500;
+    min-height: 0;
+}
+
+window#waybar {
+    background: transparent;
+    color: @text;
+}
+
+/* ============================== ISLANDS ============================== */
+.modules-left,
+.modules-center,
+.modules-right {
+    background: @island-bg;
+    border-radius: 20px;
+    padding: 0 16px;
+    border: 1px solid @island-border;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.6);
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+/* Hover glow – only border and shadow change */
+.modules-left:hover,
+.modules-center:hover,
+.modules-right:hover {
+    border-color: @accent;
+    box-shadow: 0 8px 28px rgba(203, 166, 247, 0.15);
+}
+
+/* ============================== WORKSPACES ============================== */
+#workspaces {
+    padding: 0 4px;
+}
+
+#workspaces button {
+    background: transparent;
+    color: @surface2;
+    border: none;
+    border-radius: 0;
+    padding: 0 4px;
+    margin: 0 2px;
+    transition: color 0.15s ease, background 0.15s ease;
+}
+
+#workspaces button:hover {
+    color: @text;
+    background: @surface0;
+    border-radius: 6px;
+}
+
+#workspaces button.active {
+    color: @accent;
+    font-weight: bold;
+}
+
+#workspaces button.urgent {
+    color: @red;
+}
+
+#workspaces button.empty {
+    color: @surface1;
+}
+
+/* ============================== TEMPERATURE ============================== */
+#temperature.cpu,
+#temperature.gpu {
+    padding: 0 6px;
+    transition: color 0.2s ease;
+}
+
+#temperature.cpu.warning,
+#temperature.gpu.warning {
+    color: @yellow;
+}
+
+#temperature.cpu.critical,
+#temperature.gpu.critical {
+    color: @red;
+}
+
+/* ============================== WINDOW ============================== */
+#window {
+    padding: 0 6px;
+    color: @text;
+}
+
+#window.empty {
+    color: @surface2;
+    font-style: italic;
+}
+
+/* ============================== CLOCK ============================== */
+#clock {
+    padding: 0 6px;
+    color: @text;
+    transition: color 0.2s ease;
+}
+
+#clock:hover {
+    color: @accent;
+}
+
+/* ============================== CPU ============================== */
+#cpu {
+    padding: 0 6px;
+    transition: color 0.2s ease;
+}
+
+#cpu.warning {
+    color: @yellow;
+}
+
+#cpu.critical {
+    color: @red;
+}
+
+/* ============================== MEMORY ============================== */
+#memory {
+    padding: 0 6px;
+    transition: color 0.2s ease;
+}
+
+#memory.warning {
+    color: @yellow;
+}
+
+#memory.critical {
+    color: @red;
+}
+
+/* ============================== NETWORK ============================== */
+#network {
+    padding: 0 6px;
+    transition: color 0.2s ease;
+}
+
+#network.disconnected {
+    color: @surface2;
+}
+
+/* ============================== PULSEAUDIO ============================== */
+#pulseaudio {
+    padding: 0 6px;
+    transition: color 0.2s ease;
+}
+
+#pulseaudio.muted {
+    color: @surface2;
+}
+
+/* ============================== KEYBOARD LAYOUT ============================== */
+#language {
+    padding: 0 6px;
+    font-weight: bold;
+    transition: color 0.2s ease;
+}
+
+#language.us {
+    color: @blue;
+}
+
+#language.ara {
+    color: @green;
+}
+
+/* Hover for all system modules – simple color change */
+#clock:hover,
+#cpu:hover,
+#memory:hover,
+#network:hover,
+#pulseaudio:hover,
+#language:hover {
+    color: @accent;
+}
+
+#tray {
+    padding: 0 6px;
+}
+
+#tray > .passive {
+    -gtk-icon-effect: dim;
+}
+
+#tray > .needs-attention {
+    -gtk-icon-effect: highlight;
+}
+
+#tray menu {
+    background: @base;
+    border: 1px solid @surface0;
+    border-radius: 12px;
+    padding: 8px;
+}

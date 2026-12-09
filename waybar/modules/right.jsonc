@@ -1,0 +1,99 @@
+{
+    // ============================== RIGHT SECTION ==============================
+    "modules-right": [
+        "tray",
+        "clock",
+        "cpu",
+        "memory",
+        "network",
+        "pulseaudio",
+        "hyprland/language"
+    ],
+
+    // --------------------------- Clock ---------------------------
+    // Documentation: waybar-clock(5)
+    "clock": {
+        "interval": 60,
+        "format": "{:%Y-%m-%d  %I:%M %p}",
+        "tooltip-format": "{:%A, %B %d, %Y %H:%M:%S}",
+        "timezone": "" // Uses system local timezone
+    },
+
+    // --------------------------- CPU Usage ---------------------------
+    // Documentation: waybar-cpu(5)
+    "cpu": {
+        "interval": 2,
+        "format": "{usage}% {icon}",
+        "format-icons": ["▁", "▂", "▃", "▄", "▅", "▆", "▇", "█"],
+        "states": {
+            "warning": 70,
+            "critical": 90
+        },
+        "tooltip": false
+    },
+
+    // --------------------------- RAM Usage ---------------------------
+    // Documentation: waybar-memory(5)
+   "memory": {
+    "interval": 5,
+    "format": "{used:0.1f}G / {total:0.1f}G",
+    // You can also keep an icon if you like:
+    // "format": "󰍛 {used:0.1f}G / {total:0.1f}G",
+    "states": {
+        "warning": 80,
+        "critical": 95
+    },
+    "tooltip": false
+},
+
+    // --------------------------- Network ---------------------------
+    // Documentation: waybar-network(5)
+   "network": {
+    "interface": "enp10s0",
+    "interval": 5,
+
+    "format-ethernet": "󰈀",
+    "format-wifi": "{icon}",
+    "format-linked": "󰖪",
+    "format-disconnected": "󰖪",
+    "format-disabled": "󰖪",
+
+    "format-icons": ["󰤯", "󰤟", "󰤢", "󰤥", "󰤨"],
+
+    "tooltip-format": "{ifname}\nIP: {ipaddr}/{cidr}\nGW: {gwaddr}",
+    "tooltip-format-ethernet": "{ifname} (ethernet)\nIP: {ipaddr}/{cidr}\nGW: {gwaddr}",
+    "tooltip-format-wifi": "{essid} ({signalStrength}%)\nIP: {ipaddr}",
+
+    "on-click": "$HOME/.config/waybar/scripts/toggle_network.sh",
+    "on-click-right": "nm-connection-editor"
+},
+    // --------------------------- System Tray ---------------------------
+    "tray": {
+        "icon-size": 16,
+        "spacing": 8,
+        "icon-theme": "Catppuccin-SE", // matches the GTK icon theme on this system
+        "show-passive-items": false
+    },
+    // --------------------------- Audio (PulseAudio) ---------------------------
+    // Documentation: waybar-pulseaudio(5)
+    "pulseaudio": {
+        "format": "{volume}% {icon}",
+        "format-muted": "󰝟 ",
+        "format-icons": ["", "", ""],
+        "scroll-step": 5,
+        "on-click": "pavucontrol",
+        "tooltip": false
+    },
+
+    // --------------------------- Keyboard Layout ---------------------------
+    // Documentation: waybar-hyprland-language(5)
+    "hyprland/language": {
+        "format": " {}",
+        "format-en": "EN",
+        "format-ar": "AR"
+        // You need to find your keyboard name with:
+        //   hyprctl devices | grep -A 5 "keyboard"
+        // Then set it here:
+        //"keyboard-name": "sino-wealth-gaming-kb--keyboard"
+    }
+}

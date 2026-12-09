@@ -1,0 +1,51 @@
+# Catppuccin Mocha (Mauve accent) — matches waybar, GTK, mako, niri and fuzzel.
+# Palette: https://github.com/catppuccin/catppuccin (Mocha flavor).
+
+[colors]
+[[colors.indexed_colors]]
+index = 16
+color = "0xfab387"
+
+[[colors.indexed_colors]]
+index = 17
+color = "0xf38ba8"
+
+[colors.primary]
+background = "0x1e1e2e"
+foreground = "0xcdd6f4"
+
+[colors.cursor]
+cursor = "0xcba6f7"
+text = "0x1e1e2e"
+
+[colors.vi_mode_cursor]
+cursor = "0xcba6f7"
+text = "0x1e1e2e"
+
+[colors.selection]
+background = "0x45475a"
+text = "0xcdd6f4"
+
+[colors.search.matches]
+foreground = "0x1e1e2e"
+background = "0xcba6f7"
+
+[colors.normal]
+black = "0x45475a"
+red = "0xf38ba8"
+green = "0xa6e3a1"
+yellow = "0xf9e2af"
+blue = "0x89b4fa"
+magenta = "0xcba6f7"
+cyan = "0x94e2d5"
+white = "0xbac2de"
+
+[colors.bright]
+black = "0x585b70"
+red = "0xf38ba8"
+green = "0xa6e3a1"
+yellow = "0xf9e2af"
+blue = "0x89b4fa"
+magenta = "0xcba6f7"
+cyan = "0x94e2d5"
+white = "0xcdd6f4"

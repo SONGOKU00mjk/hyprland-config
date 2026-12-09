@@ -1,0 +1,25 @@
+{
+    // ============================== CENTER SECTION ==============================
+    "modules-center": [
+        "hyprland/window"
+    ],
+
+    // --------------------------- Hyprland Window ---------------------------
+    // Documentation: waybar-hyprland-window(5)
+    "hyprland/window": {
+        "format": "{title}",
+        "max-length": 60,
+        "icon": true,
+        "icon-size": 16,
+        "separate-outputs": true, // Shows the window on the monitor the bar is on
+        "rewrite": {
+            "(.*) - Mozilla Firefox": "󰈹 $1",
+            "(.*) - Discord": "󰙯 $1",
+            "(.*) - Visual Studio Code": "󰨞 $1",
+            "(.*) - Code - OSS": "󰨞 $1",
+            "(.*) - zsh": "󰞳 $1"
+        },
+        "tooltip": true,
+        "tooltip-format": "{title}\n{class}"
+    }
+}

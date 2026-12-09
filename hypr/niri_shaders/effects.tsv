@@ -1,0 +1,19 @@
+bloom	Scale in from the centre on open, collapse to it on close
+blur	a Blur animation
+chromatic_edge	Expanding geometric mask with chromatic edge bloom and hue shift
+dither-glitch	Dither fade in, glitch out
+energize_b_niri	Burn-My-Windows Energize B style effect
+fold-window	Folds up like a door from the bottom edge
+glide	a softer Apple-like glide
+glitch_00	RGB channel split that converges as the window opens
+glitch_01	a glitch animation
+incinerate	Burn-My-Windows style fire burn
+mushroom	just like that ol' 8bit pumber
+pixel-sort	Reverse pixel-sort into the original window on open, then sort and fade on close
+pixelate	Pixelate the window content, border stays sharp
+pop-drop	Pops in on open, falls and rotates away on close
+prism_fold	A full chromatic prism animation
+ribbons	Split into tilted ribbons at a random angle
+roll-drop	Rolls in from above, falls out of the bottom
+smoke	a smoke animation
+tv_crt	CRT television style power-on and power-off animation
