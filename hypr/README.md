@@ -98,9 +98,10 @@ missing:
 | `Mod+Shift+Slash` | `SUPER + SHIFT + SLASH` (`scripts/keybinds-overlay.sh`) |
 
 Two things are only approximated: `Mod+F` (maximize-column) is Hyprland's
-`fullscreen maximized`; and input focus is click-to-focus here
-(`follow_mouse = 0`), whereas the niri config enables focus-follows-mouse — the
-Hyprland setting is deliberate, so the pointer never steals focus from a
-maximized window or a game. Shadow, blur and border colours are left as the
+`fullscreen maximized`; and niri's `max-scroll-amount="0%"` (hover focuses
+without scrolling) has no separate Hyprland knob — with hover focus on
+(`follow_mouse = 1`), moving the pointer over a column can scroll the tape to
+it. Set `follow_mouse = 0` in `config/input.lua` for click-to-focus instead.
+Shadow, blur and border colours are left as the
 Hyprland theme has them — see `config/decoration.lua` if you want to copy
 niri's.

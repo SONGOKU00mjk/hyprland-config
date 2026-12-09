@@ -29,9 +29,9 @@ hl.config({
 		-- bring the column fully into view instead of centering it.
 		focus_fit_method = 1,
 
-		-- Focus may move the tape (as it does in niri). Input focus is
-		-- click-to-focus (input.lua: follow_mouse = 0), so hovering never
-		-- drags the tape around; only keyboard focus and clicks do.
+		-- Focus may move the tape (as it does in niri). Hover focus is on
+		-- (input.lua: follow_mouse = 1), so moving the pointer over a column
+		-- can scroll the tape to it, same as in niri.
 		follow_focus = 1,
 		follow_min_visible = 0.4,
 

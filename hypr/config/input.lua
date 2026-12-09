@@ -15,10 +15,8 @@ hl.config({
 		accel_profile = "flat",
 		natural_scroll = false,
 
-		-- Focus: click to focus.
-		-- With follow_mouse = 1 (hover focus) just moving the pointer over a
-		-- window — a maximized one, a game, the terminal you are not using —
-		-- pulls focus to it. 0 keeps focus where it is until you click.
+		-- Focus follows the pointer (hover focus, like niri): moving over a
+		-- window focuses it. Set 0 for click-to-focus instead.
 		follow_mouse = 1,
 		mouse_refocus = false, -- only applies with follow_mouse = 1
 		focus_on_close = 2, -- hand focus to the most recently used window
